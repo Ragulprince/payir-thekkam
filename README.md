@@ -1,6 +1,6 @@
 # Payir Thekkam - Farmer Storage Facility Management System
 
-> **Built collaboratively during KoHacks Buildathon**  
+> **Built collaboratively during KoHacks 2025**  
 > **Official Repository of Kotlin User Group Chennai**
 
 ## 🌾 About
@@ -256,15 +256,10 @@ This project is part of the Kotlin User Group Chennai community. Please check wi
 
 ## 👥 Kotlin User Group Chennai
 
-Join us:
-- [Meetup](https://www.meetup.com/kotlin-user-group-chennai/)
-- [GitHub](https://github.com/kotlin-user-group-chennai)
-- [Twitter](https://twitter.com/kotlin_chennai) (if available)
 
 ## 🙏 Acknowledgments
 
-- Built collaboratively during **KoHacks Buildathon**
-- All contributors from **Kotlin User Group Chennai**
+- Built collaboratively during **KoHacks 2025**
 - Special thanks to all participants who made this project possible
 
 ---
