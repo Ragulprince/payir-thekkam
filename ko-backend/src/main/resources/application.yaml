@@ -1,0 +1,7 @@
+ktor:
+    application:
+        modules:
+            - com.kug.ApplicationKt.module
+    deployment:
+        port: 3000
+        host: 127.0.0.1
