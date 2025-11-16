@@ -207,6 +207,39 @@ cd kotlin-ui
 ./gradlew build
 ```
 
+
+
+## 📷 Screenshots
+
+### UI
+
+Below are the UI screenshots for Payir Thekkam (images are stored in `docs/screenshots/`):
+
+![Login](docs/screenshots/Screenshot.png)
+![Dashboard](docs/screenshots/Screenshot1.png)
+![Facility](docs/screenshots/Screenshot2.png)
+![Agri Dept User](docs/screenshots/Screenshot3.png)
+
+How to add your own screenshots:
+
+- Create a folder to store screenshots (we use `docs/screenshots/` here).
+- Add images to the folder and commit them with Git. Example:
+
+    - `git add docs/screenshots/my-screenshot.png`
+    - `git commit -m "Add screenshot of booking flow"`
+    - `git push origin feature/add-screenshots`
+
+- In README, reference the image using a relative path:
+
+    - Markdown: `![Alt text](docs/screenshots/my-screenshot.png)`
+
+Notes:
+
+- Use descriptive alt text for accessibility.
+- Keep image sizes reasonable for faster loading; prefer PNG/JPEG/WebP for screenshots.
+- For larger documentation, consider using an `docs/` folder at repo root.
+
+
 ## 🤝 Contributing
 
 This is an official repository of **Kotlin User Group Chennai**. Contributions are welcome!
